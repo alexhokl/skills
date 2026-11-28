@@ -21,8 +21,7 @@ needs any of these does not belong in this repository.
   Supporting file names are snake_case.
 - `commands/` — slash commands, one `*.md` file per command. Helper scripts
   sit in `commands/scripts/`, named after their command.
-- `skills/.gitkeep` and `commands/.gitkeep` keep the directories in git
-  while they are empty.
+- `commands/.gitkeep` keeps the directory in git while it is empty.
 
 ## SKILL.md structure
 
