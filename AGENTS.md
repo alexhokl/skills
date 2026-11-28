@@ -32,6 +32,9 @@ catalogue sections.
 When adding a query or script, also list it in the skill's `SKILL.md`
 catalogue so the agent can find it.
 
+When adding, renaming or removing a skill or command, update the list in
+`README.md`.
+
 ## Safety rules
 
 - State in `# Restrictions` whether a skill is read-only or what it writes.

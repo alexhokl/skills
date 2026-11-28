@@ -3,6 +3,16 @@
 Agent skills and slash commands for Claude Code and other agents that read
 `SKILL.md` skills.
 
+## Skills
+
+- [`create-annotated-japanese-sentences`](skills/create-annotated-japanese-sentences/SKILL.md)
+  — turns Japanese sentences into a self-contained HTML page with
+  colour-coded word types, furigana, per-word English glosses, a translation
+  and read-aloud buttons; can also annotate many Markdown files in bulk.
+- [`hkt-date-range`](skills/hkt-date-range/SKILL.md) — gives the current
+  bi-weekly reporting window in Hong Kong Time: the 14 days ending at the
+  most recent Monday midnight.
+
 ## Layout
 
 - `skills/<name>/SKILL.md` — one directory per skill, with any supporting
