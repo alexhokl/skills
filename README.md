@@ -12,6 +12,9 @@ Agent skills and slash commands for Claude Code and other agents that read
 - [`hkt-date-range`](skills/hkt-date-range/SKILL.md) — gives the current
   bi-weekly reporting window in Hong Kong Time: the 14 days ending at the
   most recent Monday midnight.
+- [`hopenpgp-tools`](skills/hopenpgp-tools/SKILL.md) — lints OpenPGP keys
+  for best practices, dumps packets, queries keyrings, fetches keys over WKD
+  or HKP, and signs, verifies, encrypts or decrypts with the `hop` SOP CLI.
 
 ## Commands
 
