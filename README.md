@@ -5,6 +5,10 @@ Agent skills and slash commands for Claude Code and other agents that read
 
 ## Skills
 
+- [`convert-image-with-granite-docling`](skills/convert-image-with-granite-docling/SKILL.md)
+  — converts images of document pages, screenshots or scans to Markdown or
+  HTML locally with the MLX model `ibm-granite/granite-docling-v2-2b-mlx`
+  and docling-core.
 - [`create-annotated-japanese-sentences`](skills/create-annotated-japanese-sentences/SKILL.md)
   — turns Japanese sentences into a self-contained HTML page with
   colour-coded word types, furigana, per-word English glosses, a translation
