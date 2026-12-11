@@ -19,6 +19,10 @@ Agent skills and slash commands for Claude Code and other agents that read
 - [`hopenpgp-tools`](skills/hopenpgp-tools/SKILL.md) — lints OpenPGP keys
   for best practices, dumps packets, queries keyrings, fetches keys over WKD
   or HKP, and signs, verifies, encrypts or decrypts with the `hop` SOP CLI.
+- [`kiwix-tools`](skills/kiwix-tools/SKILL.md) — finds and downloads ZIM
+  files (offline Wikipedia and more) from the Kiwix catalog, searches and
+  reads their articles through `kiwix-serve`'s HTTP API, and manages Kiwix
+  library XML files.
 - [`weather-wttr`](skills/weather-wttr/SKILL.md) — answers weather questions
   (current conditions, forecasts, rain chance, sunrise/sunset, moon phase)
   with `curl` from [wttr.in](https://github.com/chubin/wttr.in).
