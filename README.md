@@ -19,6 +19,11 @@ Agent skills and slash commands for Claude Code and other agents that read
   files (offline Wikipedia and more) from the Kiwix catalog, searches and
   reads their articles through `kiwix-serve`'s HTTP API, and manages Kiwix
   library XML files.
+- [`pdfcraft-cli`](skills/pdfcraft-cli/SKILL.md) — inspects, renders and
+  extracts text from PDFs, edits pages and metadata, combines, extracts and
+  splits documents, and runs PdfCraft's automation tools (comments, forms,
+  passwords) with the `pdfcraft-cli` command of
+  [PdfCraft](https://github.com/storytold/pdfcraft).
 - [`weather-wttr`](skills/weather-wttr/SKILL.md) — answers weather questions
   (current conditions, forecasts, rain chance, sunrise/sunset, moon phase)
   with `curl` from [wttr.in](https://github.com/chubin/wttr.in).
