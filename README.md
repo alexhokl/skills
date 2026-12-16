@@ -19,6 +19,10 @@ Agent skills and slash commands for Claude Code and other agents that read
   files (offline Wikipedia and more) from the Kiwix catalog, searches and
   reads their articles through `kiwix-serve`'s HTTP API, and manages Kiwix
   library XML files.
+- [`mlx-image-to-svg`](skills/mlx-image-to-svg/SKILL.md) — converts an image
+  (diagram, logo, chart or photo) to SVG locally on Apple Silicon with the
+  [Unlimited-SVG](https://huggingface.co/baidu/Unlimited-SVG) MLX model, then
+  checks and corrects the result against the image.
 - [`pdfcraft-cli`](skills/pdfcraft-cli/SKILL.md) — inspects, renders and
   extracts text from PDFs, edits pages and metadata, combines, extracts and
   splits documents, and runs PdfCraft's automation tools (comments, forms,
